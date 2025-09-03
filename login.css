@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* width: 100%;
+    height: auto; */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.login{
+    width:450px;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background: linear-gradient(lightgreen,rgb(20, 146, 196));
+    border-radius: 0.5rem;
+    margin-top: 100px;
+}
+input,textarea{
+    padding: 10px 15px;
+    border-radius: 0.5rem;
+    border: none;
+}
+button{
+    width: 200px;
+    padding: 10px 28px;
+    border-radius: 0.8rem;
+    background-color: lightgreen;
+    border: none;
+}
+h1,h2{
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+}
+h3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+}
+.prds{
+    width: 450px;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    padding-left: 20px;
+    display: none;
+}
+
+.prds .db{
+    width: 100%;
+    height: 150px;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background: linear-gradient(lightgreen,rgb(20, 146, 196));
+    margin-top: 50px;
+}
+
+.prds .box{
+    width: 100%;
+    height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 0.5rem;
+    background: linear-gradient(lightgreen,rgb(20, 146, 196));
+    margin-top: 50px;
+}
+.list{
+    width: 450px;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    margin-top: 50px;
+    display: none;
+}
+.list table{
+    width: 95%;
+    margin-left: 20px;
+}
+th{
+    background-color: lightgreen;
+}
+.list table tr,th,td{
+    padding: 20px;
+}
+p{
+    color: white;
+    font-size: 20px;
+}

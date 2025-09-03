@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+    <div class="login" id="login">
+        <h1>LOG IN</h1>
+        <input type="text" id="name" placeholder="your name">
+        <input type="password" id="password" placeholder="your password">
+        <button id="submit">Submit</button>
+        <p id="loginError" class="error"></p>
+
+    </div>
+
+    <div class="prds" id="prds">
+        <div class="db">
+            <h2>Dash Board</h2>
+            <h3>Total Products: <span id="count">0</span></h3>
+        </div>
+        
+        <div class="box">
+            <h2>Products Entry</h2>
+            <input type="text" id="pname" placeholder="Product name">
+            <input type="text" id="pprice" placeholder="Product price">
+            <input type="text" id="pqty" placeholder="Quantity">
+            <textarea  id="desc" placeholder="Description"></textarea>
+            <button id="add">Add</button>
+            <p id="msg" class="error"></p>
+
+        </div>
+    </div>
+    
+
+    <div class="list" id="list">
+        <table  border="1">
+            <thead class="result">
+                <tr>
+                    <th>Name</th><th>Price</th><th>Stock</th><th>Description</th>
+                </tr>
+            </thead>
+            <tbody id="productstable">
+
+            </tbody>
+
+        </table>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
